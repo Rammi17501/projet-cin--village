@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CinéVillage — Détails du film</title>
+  <link rel="stylesheet" href="/src/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-flex">
+      <a href="index.html" class="logo">🎬 Ciné<span>Village</span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="search.html">Rechercher</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section">
+      <a href="javascript:history.back()" class="btn btn-secondary">← Retour</a>
+    </div>
+
+    <p id="movie-status" class="status">Chargement du film...</p>
+    <article id="movie-details" class="details hidden"></article>
+  </main>
+
+  <script type="module" src="/src/js/movie.js"></script>
+</body>
+</html>

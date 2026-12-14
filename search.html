@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CinéVillage — Recherche</title>
+  <link rel="stylesheet" href="/src/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-flex">
+      <a href="index.html" class="logo">🎬 Ciné<span>Village</span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="search.html" class="active">Rechercher</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Rechercher un film</h1>
+      <p class="muted">Entrez un titre en anglais (ex. <em>Dune</em>, <em>Inception</em>, <em>Batman</em>).</p>
+
+      <form id="search-form" class="search-box">
+        <input type="search" id="search-input" placeholder="Tapez le titre d'un film..." autocomplete="off" />
+      </form>
+
+      <p id="search-status" class="status">Tapez au moins 3 caractères.</p>
+      <div id="search-results" class="grid"></div>
+
+      <div class="center">
+        <button id="load-more-btn" class="btn btn-primary hidden">Charger plus de résultats</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/js/search.js"></script>
+</body>
+</html>
