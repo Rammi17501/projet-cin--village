@@ -37,10 +37,11 @@ async function loadTrending() {
 
 async function loadMore2024() {
   load2024Btn.disabled = true;
+  status2024.classList.remove('error');
   status2024.textContent = 'Chargement...';
 
   try {
-    const data = await searchMovies('the', page2024, '2024');
+    const data = await searchMovies('night', page2024, '2024');
     const details = await Promise.all(
       data.Search.map((item) => getMovieById(item.imdbID, 'short').catch(() => item))
     );
@@ -60,6 +61,5 @@ async function loadMore2024() {
     load2024Btn.disabled = false;
   }
 }
-
 load2024Btn.addEventListener('click', loadMore2024);
 loadTrending();
