@@ -1,0 +1,14 @@
+{
+  "name": "cine-village",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "serve dist"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4",
+    "vite": "^6.0.0"
+  }
+}
